@@ -50,7 +50,13 @@ large or custom catalogs into HATS format.
    :caption: Other Datasets
 
    guide/margin_cache
-   guide/index_table   
+   guide/index_table
+
+.. toctree::
+   :maxdepth: 1
+   :caption: Deployment
+
+   guide/docker
 
 .. toctree::
    :maxdepth: 1

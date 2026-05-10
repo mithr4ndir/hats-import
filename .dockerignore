@@ -1,0 +1,51 @@
+# Keep the build context small. The Dockerfile only needs pyproject.toml,
+# README.md, LICENSE, MANIFEST.in, requirements.txt, and src/.
+
+# Version control
+.git/
+.gitattributes
+.gitignore
+.git_archival.txt
+
+# CI / tooling that does not belong in the image
+.github/
+.copier-answers.yml
+.pre-commit-config.yaml
+.readthedocs.yml
+.setup_dev.sh
+.editorconfig
+
+# Tests, docs, benchmarks
+tests/
+docs/
+benchmarks/
+
+# Python build artefacts
+**/__pycache__/
+**/*.py[cod]
+**/*.so
+*.egg-info/
+build/
+dist/
+.eggs/
+.tox/
+.nox/
+.venv/
+venv/
+
+# Caches
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Docker itself
+Dockerfile
+.dockerignore
